@@ -1,6 +1,6 @@
 # 工具介绍
 
-工具方案选型 实现 效果参考[Android性能稳定性测试工具mobileperf 开源 (天猫精灵Android性能测试-线下篇)](https://testerhome.com/topics/23449)
+工具方案选型 实现 效果参考[阿里巴巴Android性能稳定性测试工具mobileperf开源(天猫精灵Android性能测试-线下篇)](https://testerhome.com/topics/23449)
 由于Android权限控制越来越严格，通过APP跨进程获取性能数据在Android高版本已越来越困难，由于adb shell权限比较高，相信Android会一直开放开发者权限，故方案选型阶段，采用了依赖adb的方案，开发了一套Android性能稳定性工具[mobileperf](https://github.com/alibaba/mobileperf)，跟GT APP对比如下：
 
 ![工具对比](https://github.com/alibaba/mobileperf/raw/master/mobileperf/pic/tool%20compare.png)
