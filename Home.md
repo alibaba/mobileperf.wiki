@@ -164,6 +164,9 @@ activity_list=com.alibaba.ailabs.genie.contacts.MainActivity;
 
 ## pid进程号变化
 
+常驻进程，需要关注pid变化，需在config.conf中增加pid_change_focus_package配置项，多个进程，英文分号分隔
+pid_change_focus_package=com.alibaba.ailabs.genie.smartapp;com.alibaba.ailabs.genie.smartapp:core
+
 工具会把pid变化保存在pid_change.csv文件中
 ![pid change](https://github.com/alibaba/mobileperf/raw/master/mobileperf/pic/pid%20change%20table.png)
 有可能Crash，有可能进程自杀，有可能被系统杀掉，可以根据pid变化时间点附件的日志排查问题
