@@ -136,7 +136,7 @@ cpu信息在cpuinfo表中，表中各列解释
 
 ## monkey（可限制activity）
 
-mobileperf调用了Android原生的monkey，如果您想限制在指定内activity内跑monkey ，可以通过配置项，开启monkey 后，会在测试目录下生成monkey.log
+mobileperf调用了Android原生的monkey，如果您想限制在指定内activity内跑monkey ，可以通过配置项，开启monkey 后，会在测试目录下生成monkey.log，monkey=true 前提下再增加main_activity 、activity_list两个配置项
 
 ```
 #如果需要在限定activity内做monkey test，main_activity是模块的几个主入口，用分号; 分隔
