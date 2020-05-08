@@ -133,10 +133,29 @@ cpu信息在cpuinfo表中，表中各列解释
 会将logcat中出现的异常日志都保存在exception.log中
 ![image.png](https://github.com/alibaba/mobileperf/raw/master/mobileperf/pic/exception%20log.png)
 
-## monkey
 
+## monkey（可限制activity）
 
-如果配置文件中有开启monkey，有shell执行权限，工具会将monkey全量日志写在monkey.log文件中
+mobileperf调用了Android原生的monkey，如果您想限制在指定内activity内跑monkey ，可以通过配置项，开启monkey 后，会在测试目录下生成monkey.log
+
+```
+#如果需要在限定activity内做monkey test，main_activity是模块的几个主入口，用分号; 分隔
+#main_activity=com.alibaba.ailabs.genie.contacts.MainActivity
+#activity_list是准许的activity，main_activity开启前提下有效
+activity_list=com.alibaba.ailabs.genie.contacts.MainActivity;
+        com.alibaba.ailabs.genie.contacts.cmd.CmdDispatchActivity;
+        com.alibaba.ailabs.genie.contacts.cmd.transform.VoipToPstnActivity;
+        com.alibaba.ailabs.genie.contacts.add.AddContactsActivity;
+        com.alibaba.ailabs.genie.contacts.avatar.TakePhotoActivity;
+        com.alibaba.ailabs.genie.contacts.details.DetailsActivity;
+        com.alibaba.ailabs.genie.contacts.add.RelationshipActivity;
+        com.alibaba.ailabs.genie.contacts.details.DownloadTipsActivity;
+        com.alibaba.ailabs.genie.contacts.details.DownloadTipsMiniActivity;
+        com.alibaba.ailabs.genie.contacts.cmd.selectlist.call.VCallListActivity;
+        com.alibaba.ailabs.genie.contacts.cmd.selectlist.contacts.VContactListActivity;
+        com.alibaba.ailabs.genie.contacts.message.VoiceDetailsActivity
+```
+
 
 ## ANR
 
