@@ -108,7 +108,7 @@ cpu信息在cpuinfo表中，表中各列解释
 ## 内存
 
 在测试过程中会生成一个meminfo.csv文件，可以查看，表中各列解释
-![mem table](https://intranetproxy.alipay.com/skylark/lark/0/2019/png/162901/1568796716660-1941f45c-5720-4e46-a7ba-295cafe021fa.png#align=left&display=inline&height=294&margin=%5Bobject%20Object%5D&name=image.png&originHeight=588&originWidth=1926&size=1332549&status=done&style=none&width=963)
+![mem table](https://github.com/alibaba/mobileperf/raw/master/mobileperf/pic/mem%20table.png)
 
 这个csv表格是用dumpsys meminfo得出的，汇总xlsx文件会在测试结束后生成，对应meminfo这个表格
 
