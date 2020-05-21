@@ -119,7 +119,7 @@ cpu信息在cpuinfo表中，表中各列解释
 
 工具会把dumpsys meminfo的结果保存在dumpsys_meminfo.txt中，把dumpsys meminfo package的详细结果都会保存在dumpsys_meminfo_package.txt文件中，若有疑问，可以看txt里的详情数据
 
-如果手机和app有权限能am dumpheap，mobileperf还会自动导出hprof文件
+如果手机和app有权限能am dumpheap，需要apk支持导出hprof,mobileperf还会自动导出hprof文件
 
 ![mem hprof](https://github.com/alibaba/mobileperf/raw/master/mobileperf/pic/mem%20hprof.png)
 
