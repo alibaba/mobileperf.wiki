@@ -115,7 +115,7 @@ cpu信息在cpuinfo表中，表中各列解释
 每个进程会有pss部分包名的csv表格，这个表格是用dumpsys meminfo package得出的
 能把每个进程的详细内存展示出来，汇总xlsx中对应pss部分包名这个表格
 ![pss table](https://github.com/alibaba/mobileperf/raw/master/mobileperf/pic/pss%20trend.png)
-如果进程发生了内存泄露，根据曲线，很方便一眼就看出是哪部分导致泄漏，分别对应的是dumpsys meminfo package结果中 Java Heap: Native Heap: System: 后面的数字
+如果进程发生了内存泄露，根据曲线，很方便一眼就看出是哪部分导致泄漏，java_heap native_heap system分别对应的是dumpsys meminfo package结果中 Java Heap: Native Heap: System: 后面的数字
 
 工具会把dumpsys meminfo的结果保存在dumpsys_meminfo.txt中，把dumpsys meminfo package的详细结果都会保存在dumpsys_meminfo_package.txt文件中，若有疑问，可以看txt里的详情数据
 
